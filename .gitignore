@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.*
+!.env.example
+output/*
+!output/.gitkeep
+samples/products/*
+!samples/products/.gitkeep
+*.log
+.npmrc
+*.pem
+*.key
+credentials.json
+.DS_Store
+Thumbs.db

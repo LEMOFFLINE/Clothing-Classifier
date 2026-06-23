@@ -1,0 +1,31 @@
+{
+  "name": "ai-product-classifier",
+  "version": "1.0.0",
+  "description": "基于视觉大模型的商品图片批量分类、颜色识别与正反面筛选工具",
+  "type": "module",
+  "main": "src/cli.js",
+  "bin": {
+    "product-classifier": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "demo": "node scripts/create-demo-data.js && node src/cli.js --input samples/products --output output --mock",
+    "scan": "node src/cli.js --scan-only --input samples/products",
+    "test": "node --test",
+    "check": "node --check src/cli.js && node --test"
+  },
+  "keywords": [
+    "computer-vision",
+    "product-classification",
+    "image-analysis",
+    "qwen-vl",
+    "automation"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7"
+  }
+}
